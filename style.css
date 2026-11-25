@@ -1,0 +1,45 @@
+/* ===== 基础样式：改颜色先改这里 ===== */
+:root {
+  --bg: #0f1115;
+  --card: #181b22;
+  --text: #e8eaed;
+  --muted: #9aa0a6;
+  --accent: #6ea8fe;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: -apple-system, "PingFang SC", "Helvetica Neue", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+}
+
+section, header, footer { padding: 64px 24px; max-width: 720px; margin: 0 auto; }
+
+.hero { text-align: center; padding-top: 96px; }
+
+.avatar {
+  width: 88px; height: 88px; margin: 0 auto 24px;
+  border-radius: 50%; background: var(--accent);
+  color: #0f1115; font-size: 40px; font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+}
+
+h1 { font-size: 32px; margin: 0 0 8px; }
+h2 { font-size: 22px; border-left: 3px solid var(--accent); padding-left: 12px; }
+.tagline { color: var(--muted); margin-bottom: 28px; }
+
+.btn {
+  display: inline-block; padding: 10px 20px; border-radius: 8px;
+  background: var(--accent); color: #0f1115; text-decoration: none; font-weight: 600;
+}
+.btn:hover { opacity: .85; }
+
+.cards { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.card { background: var(--card); padding: 20px; border-radius: 12px; }
+.card h3 { margin-top: 0; }
+
+footer { color: var(--muted); font-size: 14px; text-align: center; }
