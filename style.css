@@ -5,6 +5,7 @@
   --text: #e8eaed;
   --muted: #9aa0a6;
   --accent: #ff8a5c;
+  --on-accent: #0f1115;
 }
 
 * { box-sizing: border-box; }
@@ -24,7 +25,7 @@ section, header, footer { padding: 64px 24px; max-width: 720px; margin: 0 auto; 
 .avatar {
   width: 88px; height: 88px; margin: 0 auto 24px;
   border-radius: 50%; background: var(--accent);
-  color: #0f1115; font-size: 40px; font-weight: 700;
+  color: var(--on-accent); font-size: 40px; font-weight: 700;
   display: flex; align-items: center; justify-content: center;
 }
 
@@ -34,7 +35,7 @@ h2 { font-size: 22px; border-left: 3px solid var(--accent); padding-left: 12px; 
 
 .btn {
   display: inline-block; padding: 10px 20px; border-radius: 8px;
-  background: var(--accent); color: #0f1115; text-decoration: none; font-weight: 600;
+  background: var(--accent); color: var(--on-accent); text-decoration: none; font-weight: 600;
 }
 .btn:hover { opacity: .85; }
 

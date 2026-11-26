@@ -25,3 +25,8 @@
 - 不要引入依赖、不要新建多余文件
 - 不要改 .git 目录、不要改 Git 历史
 - 不要动 index.html 里的 `class` 名称和 id（样式依赖它们）
+
+## 预览服务
+- 本机已有常驻预览服务（launchd: com.user.week1-preview），监听 http://127.0.0.1:4173/
+- **不要**再执行 `python3 -m http.server 4173`，端口会冲突
+- 验证页面只需：`curl -s -o /dev/null -w "%{http_code}" http://127.0.0.1:4173/`，返回 200 即正常
