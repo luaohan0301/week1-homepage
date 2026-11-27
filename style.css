@@ -40,7 +40,16 @@ h2 { font-size: 22px; border-left: 3px solid var(--accent); padding-left: 12px; 
 .btn:hover { opacity: .85; }
 
 .cards { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
-.card { background: var(--card); padding: 20px; border-radius: 12px; }
+.card {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 12px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
 .card h3 { margin-top: 0; }
 
 footer { color: var(--muted); font-size: 14px; text-align: center; }
