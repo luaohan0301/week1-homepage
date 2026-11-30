@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>待办清单</title>
+  <style>
+    body { background:#0f1115; color:#e8eaed; font-family:-apple-system,"PingFang SC",sans-serif; max-width:520px; margin:60px auto; padding:0 20px; }
+    h1 { font-size:26px; }
+    .row { display:flex; gap:8px; }
+    input { flex:1; padding:12px; border-radius:8px; border:1px solid #3a3f4a; background:#181b22; color:#e8eaed; font-size:16px; }
+    button { padding:12px 20px; border-radius:8px; border:0; background:#ff8a5c; color:#0f1115; font-weight:700; font-size:16px; cursor:pointer; }
+    ul { list-style:none; padding:0; margin-top:24px; }
+    li { background:#181b22; padding:12px 14px; border-radius:8px; margin-bottom:8px; display:flex; justify-content:space-between; align-items:center; }
+    li.done { text-decoration:line-through; opacity:.5; }
+    .del { background:none; border:0; color:#ff8a5c; cursor:pointer; font-size:14px; }
+  </style>
+</head>
+<body>
+  <h1>我的待办</h1>
+  <div class="row">
+    <input id="input" placeholder="要做什么？">
+    <button id="add">添加</button>
+  </div>
+  <ul id="list"></ul>
+  <script src="todo.js"></script>
+</body>
+</html>
