@@ -10,6 +10,9 @@ function save() {
 }
 
 function render() {
+  const remain = todos.filter(t => !t.done).length;
+document.getElementById("count").textContent =
+  todos.length === 0 ? "还没有待办，加一个吧" : `还有 ${remain} 项未完成`;
   list.innerHTML = "";
   todos.forEach((t, i) => {
     const li = document.createElement("li");
