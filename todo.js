@@ -34,6 +34,18 @@ document.getElementById("count").textContent =
     });
 
     li.appendChild(del);
+    const edit = document.createElement("button");
+    edit.className = "edit";
+    edit.textContent = "编辑";
+    li.appendChild(edit);
+        edit.addEventListener("click", (e) => {
+      e.stopPropagation();
+      const newText = prompt("改成什么？", todos[i].text);
+      if (newText && newText.trim()) {
+        todos[i].text = newText.trim();
+        save(); render();
+      }
+    });
     list.appendChild(li);
   });
 }
